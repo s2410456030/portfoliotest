@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:wght@100..900&amp;family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#d5bbff",
+                    "tertiary-fixed": "#ffdbd0",
+                    "on-error-container": "#ffdad6",
+                    "primary-fixed-dim": "#00dbe9",
+                    "outline": "#849495",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "secondary-fixed": "#ecdcff",
+                    "on-tertiary-fixed-variant": "#832600",
+                    "on-primary-container": "#006970",
+                    "surface-container-low": "#181c24",
+                    "inverse-surface": "#e0e2ee",
+                    "surface-variant": "#31353e",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#5d11ba",
+                    "on-secondary-container": "#c7a5ff",
+                    "secondary": "#d5bbff",
+                    "primary-fixed": "#7df4ff",
+                    "on-background": "#e0e2ee",
+                    "on-primary": "#00363a",
+                    "on-tertiary-container": "#ac3500",
+                    "tertiary": "#fff4f1",
+                    "on-secondary": "#41008b",
+                    "on-surface": "#e0e2ee",
+                    "surface": "#10131b",
+                    "on-tertiary-fixed": "#390c00",
+                    "on-surface-variant": "#b9cacb",
+                    "surface-container-high": "#262a33",
+                    "primary-container": "#00f0ff",
+                    "on-tertiary": "#5d1900",
+                    "background": "#10131b",
+                    "on-primary-fixed-variant": "#004f54",
+                    "on-error": "#690005",
+                    "outline-variant": "#3b494b",
+                    "error-container": "#93000a",
+                    "surface-tint": "#00dbe9",
+                    "surface-container-lowest": "#0a0e16",
+                    "on-primary-fixed": "#002022",
+                    "surface-bright": "#353942",
+                    "on-secondary-fixed-variant": "#5d11ba",
+                    "surface-container": "#1c2028",
+                    "primary": "#dbfcff",
+                    "surface-dim": "#10131b",
+                    "on-secondary-fixed": "#270058",
+                    "inverse-primary": "#006970",
+                    "surface-container-highest": "#31353e",
+                    "inverse-on-surface": "#2d3039",
+                    "tertiary-container": "#ffcfc0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "margin-mobile": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Bodoni Moda"],
+                    "display-lg": ["Bodoni Moda"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "title-md": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "body-sm": ["Hanken Grotesk"],
+                    "label-caps": ["Geist"]
+            },
+            "fontSize": {
+                    "headline-lg": ["40px", {"lineHeight": "1.1", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "1.0", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "title-md": ["20px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-sm": ["14px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background: linear-gradient(180deg, #02040A 0%, #0A0F1E 100%);
+            color: #e0e2ee;
+        }
+        .topo-texture {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.03) 1px, transparent 0);
+            background-size: 32px 32px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 0.5px solid rgba(255, 255, 255, 0.08);
+        }
+        .parallax-bg {
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJETfpxgTAARuCWQzMtENg4yw40ZfCM1HDdTCbggtkE7VREi1dz9GpSQrfGHuRu_Mc7aYnrPCzJQnflhLNpvhs7SmqN1uMYOnF_RdqFPTwnBKp1cFlWn6FMK_vdCX_l2MVK66mycc0jv0zgYBZj2l3JFSS6QbpgFU4rLubK6k2IbWh4-CAxX85bA1-LFdzNHaxi4WVtjYcnnB_lQu3I1Tyk4iWHFlBHQARDDIGsv-YGSsFBwsLlFrUOKqfCotge0eEoxUjehwpKvA');
+            background-attachment: fixed;
+            background-position: center top;
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: brightness(0.4) contrast(1.1);
+        }
+        .cyan-glow:active {
+            box-shadow: 0 0 30px rgba(0, 219, 233, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @media (max-width: 768px) {
+            .parallax-bg {
+                background-attachment: scroll; /* Fallback for mobile performance */
+            }
+        }
+    </style>
+</head>
+<body class="font-body-lg text-body-lg overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="full-width top-0 sticky backdrop-blur-xl bg-surface/30 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile py-4 max-w-container-max mx-auto md:px-margin-desktop">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary scale-110 active:scale-90 transition-transform duration-200 cursor-pointer p-2" data-icon="menu">menu</span>
+<h1 class="font-display-lg text-4xl text-primary tracking-tighter">S</h1>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-primary-fixed border-b border-primary-fixed pb-1" href="#work">Work</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary scale-110 active:scale-90 transition-transform duration-200 cursor-pointer p-2" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</div>
+</header>
+<main class="relative">
+<div class="fixed inset-0 topo-texture pointer-events-none z-0"></div>
+<!-- Hero Section with Parallax Image -->
+<section class="relative min-h-screen flex flex-col justify-end px-margin-mobile pb-20 max-w-container-max mx-auto z-10 md:px-margin-desktop">
+<div class="absolute inset-0 z-[-1] overflow-hidden">
+<div class="parallax-bg absolute inset-0 w-full h-full"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+</div>
+<div class="max-w-4xl">
+<p class="font-label-caps text-xs text-primary-fixed tracking-[0.5em] mb-4">PORTFOLIO '24</p>
+<h2 class="font-display-lg text-[56px] md:text-display-lg text-on-surface leading-[1.1] mb-8">
+                SIMON SPARKS / <br/>
+<span class="italic font-normal">GENERATIVE DESIGN</span>
+</h2>
+<div class="flex items-center gap-3 text-on-surface-variant animate-bounce">
+<span class="material-symbols-outlined" data-icon="south">south</span>
+<span class="font-label-caps text-[10px]">SCROLL TO DISCOVER</span>
+</div>
+</div>
+</section>
+<!-- Selected Works Section: Single Column on Mobile -->
+<section class="relative py-24 px-margin-mobile max-w-container-max mx-auto z-10 md:px-margin-desktop" id="work">
+<div class="flex flex-col mb-16 gap-4">
+<h2 class="font-headline-lg text-4xl md:text-headline-lg text-on-surface">SELECTED WORKS</h2>
+<p class="font-body-lg text-on-surface-variant max-w-md">A curation of digital experiences where mathematical precision meets organic fluidity.</p>
+</div>
+<div class="flex flex-col gap-12 md:grid md:grid-cols-12 md:gap-gutter">
+<!-- Project 1 -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="glass-card rounded-xl overflow-hidden transition-all duration-500">
+<img alt="Boundless Art: 3D Discovery" class="w-full aspect-[4/3] md:aspect-video object-cover opacity-90 transition-opacity duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZFgZrOyk2rfQ0ahEEim5FIel9dfHXNPoFvLTome7XvuBXm9RrXJC21mgTGomyTYPkUdXcUKpuG8NmydHWUwwhJ_i-N6fg9DeMMnP95hKpqyajcvcqSz1U1lVA9aelhaYOFkA2Mfwlnq4UtcZE8g7dP6Z6Br6wLCoEiH-QuyJhigz72-UqUl1tBFJBAu5NdshIlScQ-zaokbwEuoznCOMWFhokXBv1Qn_6W0RBeBfgF6q8Emuu9BjZf9UR4oGtkFEcPKzVjWFgJ-o"/>
+<div class="p-6 md:p-gutter">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-title-md text-lg text-primary-fixed uppercase tracking-wider">Boundless Art: 3D Discovery</h3>
+<span class="font-label-caps text-xs text-outline">01</span>
+</div>
+<p class="font-body-sm text-on-surface-variant">Exploring the limits of structural form and light within virtual environments. A study on how light interacts with monolithic structures.</p>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="glass-card rounded-xl overflow-hidden transition-all duration-500">
+<img alt="Art Unbound Odyssey" class="w-full aspect-square object-cover opacity-90 transition-opacity duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT_9WK4VVkGWpPiGdMBNr7Aad6HgS2heJ0x047qxhFevUXlSS9yJVsbygQ7EFp0w7Bd0yZrJPsuz-AsaNLYLOI-3DY-wtU1KG9XqZIDFLVA4pUcyT1FxlUpI9ax8QkoNPXnd1NQijE6igwLldmzEg1PDR6oMN7JJfL3Heb3z64Ar8bIrjzOJ2qHJfECgmF6OeYS3RxhhlVNghbmtc_N6kwyQRjzh1ye9vX8zkoNEJysKgviU7VoWQTuFILiHjKpq5goh61TTbaJzA"/>
+<div class="p-6 md:p-gutter">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-title-md text-lg text-primary-fixed uppercase tracking-wider">Art Unbound Odyssey</h3>
+<span class="font-label-caps text-xs text-outline">02</span>
+</div>
+<p class="font-body-sm text-on-surface-variant">A sensory journey through procedural growth and organic patterns. Each frame is a testament to algorithmic complexity.</p>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-12 group cursor-pointer">
+<div class="glass-card rounded-xl overflow-hidden flex flex-col md:flex-row transition-all duration-500">
+<div class="md:w-2/3">
+<img alt="TNQ Project" class="w-full aspect-video md:h-full object-cover opacity-90 transition-opacity duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoz_hWJ6nFBM38e4gNcDbmnG5RCY6atWzCLEF7Zmy5TWdGPU8D8uThFdFdBbskEcwCs0wVyJQpquf0cFnoBc1gObg3d7HULW8mNZ8KKS4A0Goh40mZeJekCMLdAamDwm1V6hNSBmQn9R_fsjhVLvroNu0BD_bH3NekJcXzPtyfRdSt1wVVSEefI_z8zbbXbFEBS2BDICTXoS_aje4mbWdnx1SM9qNV0py9nJXnK-Xjj2KgV-N85EE6viZbKDCs3j6cmyPIo7WzG2k"/>
+</div>
+<div class="md:w-1/3 p-6 md:p-gutter flex flex-col justify-center bg-surface-container-low/50">
+<span class="font-label-caps text-xs text-outline mb-2">03</span>
+<h3 class="font-headline-lg text-3xl md:text-headline-lg text-on-surface mb-6 uppercase tracking-tighter">TNQ Project</h3>
+<p class="font-body-lg text-on-surface-variant mb-8">Identity and motion design for a tech-driven conference. Blending fluid typography with generative textures.</p>
+<a class="inline-flex items-center gap-3 font-label-caps text-xs text-primary bg-primary/5 py-4 px-6 rounded-full border border-primary/20 w-fit active:scale-95 transition-all" href="#">
+                            VIEW CASE STUDY <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section: Single Column Stack -->
+<section class="relative py-24 px-margin-mobile bg-surface-container-lowest/30 z-10 md:px-margin-desktop" id="about">
+<div class="max-w-container-max mx-auto flex flex-col gap-12 md:grid md:grid-cols-2 md:gap-32 md:items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-label-caps text-xs text-primary-fixed mb-6 tracking-[0.5em]">THE STUDIO</h2>
+<h3 class="font-headline-lg text-3xl md:text-headline-lg text-on-surface mb-8">AT THE INTERSECTION OF CODE &amp; CANVAS.</h3>
+<div class="space-y-6 font-body-lg text-on-surface-variant">
+<p>Simon Sparks is a generative designer and creative technologist pushing the boundaries of digital expression. By leveraging emerging technologies, the studio transforms complex datasets into immersive visual narratives.</p>
+<p>Our philosophy is rooted in the belief that technology should not just automate, but elevate the human creative spark. Every project is a synthesis of rigorous engineering and avant-garde aesthetic precision.</p>
+</div>
+</div>
+<div class="order-1 md:order-2 relative aspect-[4/5] rounded-xl overflow-hidden glass-card">
+<img alt="Minimalist design studio" class="w-full h-full object-cover grayscale opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUx8kNW2Eou3qqYErXQsAfoNCY1gwIcSaAAXW9hrHaqRwcp7w5A5PMdFWEA86oXnurEKpDVq01TPdHCW70STy9ZYWyLXGOuB06YSCleMu7Tc5Vqux7HCRTv0oBgFVSS34-0jhxvYm_X8kzcOc0gEJ9r_PMAe5aovEFxR54b35Es3ZFNqv1uVkXj2sMcJFHPWBQ0U9eguwXfEzgxWjeUIWI3GG8NUYG0YHHjamO60GvqPtvE7ooYz5mTdCWPg8qhMjqz3NGFVe3Q2o"/>
+</div>
+</div>
+</section>
+<!-- Collaborate Section -->
+<section class="relative py-40 px-margin-mobile text-center max-w-container-max mx-auto z-10 md:px-margin-desktop md:py-64" id="contact">
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.03]">
+<h2 class="font-display-lg text-[120px] md:text-[240px] leading-none select-none">COLLAB</h2>
+</div>
+<div class="relative z-20 flex flex-col items-center">
+<p class="font-label-caps text-xs text-primary-fixed mb-8">HAVE A VISION?</p>
+<button class="group relative px-10 py-12 md:px-12 md:py-8 bg-transparent border border-primary-fixed/30 cyan-glow transition-all duration-500 active:scale-95 flex flex-col items-center gap-4">
+<span class="font-display-lg text-4xl md:text-headline-lg text-primary tracking-tighter group-hover:tracking-widest transition-all duration-700">LET'S COLLABORATE</span>
+<span class="material-symbols-outlined text-5xl text-primary-fixed md:absolute md:-bottom-4 md:-right-4 md:text-4xl" data-icon="north_east">north_east</span>
+</button>
+<div class="mt-20 flex flex-wrap justify-center gap-8 md:mt-32 md:gap-gutter">
+<a class="font-label-caps text-xs text-on-surface-variant hover:text-primary-fixed transition-colors py-2" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-xs text-on-surface-variant hover:text-primary-fixed transition-colors py-2" href="#">LINKEDIN</a>
+<a class="font-label-caps text-xs text-on-surface-variant hover:text-primary-fixed transition-colors py-2" href="#">BEHANCE</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="full-width relative bg-surface-container-lowest border-t border-outline-variant/10 py-12">
+<div class="flex flex-col items-center w-full px-margin-mobile gap-10 max-w-container-max mx-auto md:flex-row md:justify-between md:px-margin-desktop">
+<h2 class="font-display-lg text-4xl text-on-surface">S</h2>
+<div class="flex flex-wrap justify-center gap-6 md:gap-gutter">
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary-fixed transition-all opacity-80" href="#">About</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary-fixed transition-all opacity-80" href="#">Work</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary-fixed transition-all opacity-80" href="#">Shop</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary-fixed transition-all opacity-80" href="#">Contacts</a>
+</div>
+<p class="font-label-caps text-[9px] text-primary-fixed/60 text-center tracking-widest">© 2024 SIMON SPARKS • ALL RIGHTS RESERVED</p>
+</div>
+</footer>
+</body></html>
